@@ -1,12 +1,56 @@
 # E-COMMERCE INVENTORY SYSTEM
 Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.ee/) Wikisse! Meil on hea meel, et oled jõudnud siia ja soovid rohkem teada meie lahenduse kohta. 
 ## Projekti eesmärk
+* AI kasutama õppimine
+* AI abil laosüsteemi planeerimine ja struktureerimine, ideede korje ja valideerimine, programmeerimine
+* Luua e-poe laosüsteem
 ## Lingid
-* 
-
+* figma (avalik link)
+* meie veebileht
 ## Meeskond
-* 
+* Anne Ruusmann - koordinaator
+* Kadi Antonov - dokumentatsioon
+* Hendrik Aksalu - UI disain, dokumentatsioon
+* Robin Vaga - dokumentatsioon
+* Silvio Tsurkan - UI disain, Figma, Figma juhendamine
+* Ken-Martti Paju - UI disain, Figma
+* Otto Nuum - Front-end, Tailwind CSS
+* Kevin Jašin - Back-end
+* Jakob Vapper - Full-stack, Tailwind CSS, andmebaas
+## Töövahendid
+* Slack - suhtluskanal
+* Figma - UI disain
+* Tailwind CSS - disaini andmekogu, töö kiirendamiseks
+* Tahvel - kiired visandused
+* ChatGPT - ideede korje ja valideerimine, laosüsteemi planeerimine ja struktureerimine
+* GitHub Copilot - programmeerimine, debuggimine
+* MySQL Workbench - andmebaasi haldus
+* VS Code - koodihaldus
+* Laravel Herd - tööriist Laraveli kiireks ülesseadmiseks Windows arvutites
+* Suur ekraan - ühistöö ja planeerimisel arutlemiseks
+* Google Drive - AI vetsluste talletamine
 ## Projekti kulg
+1. Esmane rollide jaotus
+* Küsisime AI käest kuidas 8-liikemlises meeskonnas e-poe laosüsteemi loomisel rolle jagada.
+* Tegime esmase rollijaotuse
+2. AI abil töö planeerimine
+* Küsisime AI käest kuidas e-poe laosüsteemi loomist planeerida. Küsisime põhiliste funktsionaalsuste kohta, palusime anda näiteid.
+* Küsisime AI käest abi andmebaasi tabelite struktrueerimisel, palusime anda nii häid kui halbu näiteid.
+* Küsisime AI käest milliseid funktsionaalsusi võiks automatiseerida ja mis on nende automatiseerimise plussid ja miinused.
+> Mõtteid selle etapi kohta: Läksime küsimustega kohati väga spetsiifiliseks olukorras, kus meil ei olnud veel stack valitud.
+3. AI abil peavaate funktsionaalsuste ja struktuuri väljatöötamine
+* Küsisime AI käest kes on laosüsteemi kasutajad ja millised võivad nende rollid olla.
+* Valisime välja laohalduri rolli ja palusime AI'l luua meile selle rolli jaoks _Use Case_'i.
+* Küsisime AI käest millist infot võiks laoseisu jälgimise vaade sisaldada. Lasime AI'l luua visuaalse tabeli tulpade ja veergudega. Küsisime täpsustavaid küsimusi tabeli pealkirjade kohta. Lasime lisada veel ühe tulba.
+* Arutlesime milliste pealkirjade järgi võiks saada tabelis olevat infot sorteerida
+4. AI abil _Search Mask_'i struktuuri loomine
+* Küsisime AI käest kuidas laohalduril oleks kõige mugavam tooteid otsida, palusime häid ja halbu näiteid _Search Mask_'idest.
+* Lasime AI'l visuaalse kuvandi luua, arutasime mida lisaksime juurde ja mida muudaksime. Ütlesime AI'le mida muuta ja lasime uue visuaali luua.
+* Arutasime milliste pealkirjade järgi võiks saada tabelis olevat infot filtreerida. Arutlesime kuidas otsing töötaks: osaline vaste esmalt nime ja siis kirjelduse põhjal. Küsisime AI'lt plusse ja miinuseid _autocomplete_'i otsingus kasutamisel.
+5. Stacki valimine
+* Otsustasime kasutada: Laravel (PHP, Blade), MySQL, Tailwind CSS, Zone.
+## Analüüs
+
 
 
 
