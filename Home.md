@@ -14,7 +14,7 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * Robin Vaga - dokumentatsioon
 * Silvio Tsurkan - UI disain, Figma, Figma juhendamine
 * Ken-Martti Paju - UI disain, Figma
-* Otto Nuum - Front-end, Tailwind CSS, testimine
+* Otto Nuum - Front-end, Tailwind CSS
 * Kevin Jašin - Back-end
 * Jakob Vapper - Full-stack, Tailwind CSS, andmebaas
 ## Töövahendid
@@ -64,9 +64,10 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * Hakkasime põhifunktsioonide kõrvale lisafunktsioone tegema.
 * Hakkasime UI disaini lisama, _branch_'ide _merge_'imisel tekkis probleem, proovisime seda lahendada
 10.Testimine, dokumenteerimine, analüüs
-* Alustasime dokumentatsiooni kirjutamisega GitHub Wiki's.
-* Alustasime manuaalse testimisega, lõime _issue_'d
-* Alustasime eneseanalüüside kirjutamisega
+* Dokumentatsiooni kirjutamine GitHub Wiki's.
+* Manuaalne testimimine, lõime _issue_'d
+* Eneseanalüüside kirjutamine
+* ReadME faili loomine
 ## Analüüs
 
 
