@@ -14,7 +14,7 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * Robin Vaga - dokumentatsioon
 * Silvio Tsurkan - UI disain, Figma, Figma juhendamine
 * Ken-Martti Paju - UI disain, Figma
-* Otto Nuum - Front-end, Tailwind CSS
+* Otto Nuum - Front-end, Tailwind CSS, testimine
 * Kevin Jašin - Back-end
 * Jakob Vapper - Full-stack, Tailwind CSS, andmebaas
 ## Töövahendid
