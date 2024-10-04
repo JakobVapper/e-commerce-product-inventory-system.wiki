@@ -15,6 +15,8 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 
 ## Meeskond
 
+![20241004_093628 1](https://github.com/user-attachments/assets/0023198b-db54-4178-9f88-d0271b3aac58)
+
 * Anne Ruusmann - koordinaator
 * Kadi Antonov - dokumentatsioon
 * Hendrik Aksalu - UI disain, dokumentatsioon
