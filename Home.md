@@ -29,7 +29,8 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * VS Code - koodihaldus
 * Laravel Herd - tööriist Laraveli kiireks ülesseadmiseks Windows arvutites
 * Suur ekraan - ühistöö ja planeerimisel arutlemiseks
-* Google Drive - AI vetsluste talletamine
+* Google Drive - AI veluste talletamine
+* Lighthouse - ligipääsetavuse testimine
 ## Projekti kulg
 1. Esmane rollide jaotus
 * Küsisime AI käest kuidas 8-liikemlises meeskonnas e-poe laosüsteemi loomisel rolle jagada.
