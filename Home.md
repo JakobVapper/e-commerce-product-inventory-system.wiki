@@ -48,7 +48,16 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * Lasime AI'l visuaalse kuvandi luua, arutasime mida lisaksime juurde ja mida muudaksime. Ütlesime AI'le mida muuta ja lasime uue visuaali luua.
 * Arutasime milliste pealkirjade järgi võiks saada tabelis olevat infot filtreerida. Arutlesime kuidas otsing töötaks: osaline vaste esmalt nime ja siis kirjelduse põhjal. Küsisime AI'lt plusse ja miinuseid _autocomplete_'i otsingus kasutamisel.
 5. Stacki valimine
-* Otsustasime kasutada: Laravel (PHP, Blade), MySQL, Tailwind CSS, Zone.
+* Otsustasime kasutada: Laravel (PHP, Blade), MySQL, Tailwind CSS, Zone, Figma.
+6. Projekti ja Laraveli ülesseadmine
+* Laadisime alla Laravel Herd tööriista isiklikesse arvutitesse.
+* Jakob seadis üles GitHub _repository_, lõi Laravel'i abil projekti, ja lükkas selle GitHub'i ülesse.
+* Laravel'i ülesseadmisel tekkinud probleemid: kooliarvutid ei lasknud Laravel Herd'i ilma administraatori õigusteta alla laadida, Linux arvutis ei olnud võimalik Laravel Herd'i alla laadida.
+* Aega kulus ka PowerShell'is Git'i seadistamisele: installisime Git'i, lisasime GitHub konto andmed, lõime uue SSH võtme ja lisasime selle GitHub'is oma konto alla.
+7. UI disain Figmas
+* Paralleelselt projekti ja Laravel'i ülesseadmisega tegid Silvio, Ken-Martti ja Hendrik Figmas meie projektile UI vaated.
+* Teisel päeval vaadati disain üle ja tehti väiksemad muudatused.
+
 ## Analüüs
 
 
