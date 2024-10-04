@@ -6,7 +6,7 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * Luua e-poe laosüsteem
 ## Lingid
 * [Figma](https://www.figma.com/design/qcRZq6H3XwSagUuPyWkenO/Untitled?node-id=0-1&node-type=canvas&t=npqbDBKH0DxW9Cr9-0)
-* [Meie veebileht](https://e-comm.tak22vapper.itmajakas.ee/dashboard)
+* [Meie veebileht](https://e-comm.tak22vapper.itmajakas.ee/products)
 ## Meeskond
 * Anne Ruusmann - koordinaator
 * Kadi Antonov - dokumentatsioon
