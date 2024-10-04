@@ -53,11 +53,20 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * Laadisime alla Laravel Herd tööriista isiklikesse arvutitesse.
 * Jakob seadis üles GitHub _repository_, lõi Laravel'i abil projekti, ja lükkas selle GitHub'i ülesse.
 * Laravel'i ülesseadmisel tekkinud probleemid: kooliarvutid ei lasknud Laravel Herd'i ilma administraatori õigusteta alla laadida, Linux arvutis ei olnud võimalik Laravel Herd'i alla laadida.
-* Aega kulus ka PowerShell'is Git'i seadistamisele: installisime Git'i, lisasime GitHub konto andmed, lõime uue SSH võtme ja lisasime selle GitHub'is oma konto alla.
+* Aega kulus ka PowerShell'is Git'i seadistamisele: installisime Git'i, lisasime GitHub konto andmed, lõime uue SSH võtme ja lisasime selle GitHub'is oma konto alla. Kloonisime projekti GitHub'ist.
+* Panime andmebaasi ja lehe Zone'i üles.
 7. UI disain Figmas
 * Paralleelselt projekti ja Laravel'i ülesseadmisega tegid Silvio, Ken-Martti ja Hendrik Figmas meie projektile UI vaated.
 * Teisel päeval vaadati disain üle ja tehti väiksemad muudatused.
-
+8. Vajalike funktsioonide edasi planeerimine
+* Panime kirja mõtteid kuidas asju edasi arendada, kui meil selleks aega peaks olema: "Telli" nupp, tellimise automatiseerimine, tarnijate vaade, sisselogimine, otsing koos filtreerimise ja sorteerimisega, kommenteerimise väli, tellimuste ajalugu.
+9. Lisafunktsioonide ja UI disaini lisamine
+* Hakkasime põhifunktsioonide kõrvale lisafunktsioone tegema.
+* Hakkasime UI disaini lisama, _branch_'ide _merge_'imisel tekkis probleem, proovisime seda lahendada
+10.Testimine, dokumenteerimine, analüüs
+* Alustasime dokumentatsiooni kirjutamisega GitHub Wiki's.
+* Alustasime manuaalse testimisega, lõime _issue_'d
+* Alustasime eneseanalüüside kirjutamisega
 ## Analüüs
 
 
