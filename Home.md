@@ -5,8 +5,8 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * AI abil laosüsteemi planeerimine ja struktureerimine, ideede korje ja valideerimine, programmeerimine
 * Luua e-poe laosüsteem
 ## Lingid
-* figma (avalik link)
-* meie veebileht
+* Figma: [Figma](https://www.figma.com/design/qcRZq6H3XwSagUuPyWkenO/Untitled?node-id=0-1&node-type=canvas&t=npqbDBKH0DxW9Cr9-0)
+* Meie veebileht: [Meie veebileht](https://e-comm.tak22vapper.itmajakas.ee/)
 ## Meeskond
 * Anne Ruusmann - koordinaator
 * Kadi Antonov - dokumentatsioon
