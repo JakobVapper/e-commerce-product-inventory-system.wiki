@@ -1,4 +1,4 @@
-# E-COMMERCE INVENTORY SYSTEM
+__# E-COMMERCE INVENTORY SYSTEM
 
 Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.ee/products) Wikisse! Meil on hea meel, et oled jõudnud siia ja soovid rohkem teada meie lahenduse kohta. 
 
@@ -66,6 +66,8 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * Küsisime AI käest kuidas laohalduril oleks kõige mugavam tooteid otsida, palusime häid ja halbu näiteid _Search Mask_'idest.
 * Lasime AI'l visuaalse kuvandi luua, arutasime mida lisaksime juurde ja mida muudaksime. Ütlesime AI'le mida muuta ja lasime uue visuaali luua.
 ![image (2)](https://github.com/user-attachments/assets/4e65219d-0262-4e3e-9911-4086290da55e)
+![image](https://github.com/user-attachments/assets/9eb4e2b2-7cae-432c-973e-f225cf0f2110)
+
 * Arutasime milliste pealkirjade järgi võiks saada tabelis olevat infot filtreerida. Arutlesime kuidas otsing töötaks: osaline vaste esmalt nime ja siis kirjelduse põhjal. Küsisime AI'lt plusse ja miinuseid _autocomplete_'i otsingus kasutamisel.
 
 **5. Stacki valimine**
