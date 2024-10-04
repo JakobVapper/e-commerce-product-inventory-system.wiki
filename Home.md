@@ -17,6 +17,7 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * Otto Nuum - Front-end, Tailwind CSS
 * Kevin Jašin - Back-end
 * Jakob Vapper - Full-stack, Tailwind CSS, andmebaas
+* Kristo Lember - Puudus
 ## Töövahendid
 * Slack - suhtluskanal
 * Figma - UI disain
@@ -66,6 +67,8 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 9. Lisafunktsioonide ja UI disaini lisamine
 * Hakkasime põhifunktsioonide kõrvale lisafunktsioone tegema.
 * Hakkasime UI disaini lisama, _branch_'ide _merge_'imisel tekkis probleem, proovisime seda lahendada
+* Andmebaasiga edasi töötamine
+![image (4)](https://github.com/user-attachments/assets/aea735d3-e902-4a90-a92c-4efd607cbc9d)
 10.Testimine, dokumenteerimine, analüüs
 * Dokumentatsiooni kirjutamine GitHub Wiki's.
 * Manuaalne testimimine, lõime _issue_'d
@@ -80,9 +83,6 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 * Otto - Sain proovida testimist ja githubiga rohkem erroreid saada. Huvitav oli see et enne polnud teinud mitme inimsesega projekti teinud mis oli Zone's. Leidsin uusi probleeme mis võivad tekkida Zone'ga. Töö seletus/plaan oli keerulisem kui see tegelt oli.
 * Kevin - Panin tööle esimest korda Laravel ja Herd. Tegin natuke disaini kasutades Talwind aga pärast seda me ei kasutanud, aitasin teisi nii palju kui sain, õppisin paremini tiimis töötada.
 * Silvio - Mina olen teinud Figma desaini, ning juhatasin teis inimesi Figmas, selgitasin neilie mida peab tegema ja olen õppinud kuidas olla Figma juht, ning kuidas teha gruppi tõõd desain valdkonnas.
-* Anne - Olles projektikoordinaator, seisin silmitsi mitmete väljakutsetega, kuid tänu AI kasutamisele suutsin luua ja järgida struktuuri palju efektiivsemalt. AI abi võimaldas mul automatiseerida teatud ülesandeid ja keskenduda olulistele aspektidele, mis muidu oleksid võtnud rohkem aega.
-
-Olen aktiivselt osalenud dokumentatsiooni koostamises ja andmebaasi täiendamises, sealhulgas tarnijate tabeli loomises. Kasutades GitHubi, suutsin efektiivselt hallata ülesandeid, luues issuesid ja määrates neile täitjad. See aitas tagada, et kõik projekti liikmed oleksid kursis oma ülesannetega ja et tööprotsess kulgeks sujuvalt.
-
-Eriti tahan rõhutada oma tiimi liikmete panust. Koostöine ja viisakas töökeskkond, mille nad aitasid luua ja hoida, mängis olulist rolli meie edus. Nende toimetulek ja abi inspireeris mind ja tõstis kogu meeskonna motivatsiooni.
 * Kadi - Õppisin dokumenteerimist, sain seadistada Git'i Powershell'is, luua SSH võtme ja kloonida repo, osalesin arutlustes. Õppisin projekti planeerimise kohta ning kuidas AI abi kasutada töö planeerimisel.
+* Anne - 
+![image (5)](https://github.com/user-attachments/assets/7e7107ed-b987-488d-a2ef-33f09c2075be)
