@@ -41,7 +41,7 @@ Tere tulemast meie e-poe [laosüsteemi](  https://e-comm.tak22vapper.itmajakas.e
 3. AI abil peavaate funktsionaalsuste ja struktuuri väljatöötamine
 * Küsisime AI käest kes on laosüsteemi kasutajad ja millised võivad nende rollid olla.
 * Valisime välja laohalduri rolli ja palusime AI'l luua meile selle rolli jaoks _Use Case_'i.
-* Küsisime AI käest millist infot võiks laoseisu jälgimise vaade sisaldada. Lasime AI'l luua visuaalse tabeli tulpade ja veergudega. Küsisime täpsustavaid küsimusi tabeli pealkirjade kohta. Lasime lisada veel ühe tulba.
+* Küsisime AI käest millist infot võiks laoseisu jälgimise vaade sisaldada. Lasime AI'l luua visuaalse tabeli tulpade ja veergudega. Küsisime täpsustavaid küsimusi tabeli pealkirjade kohta. Lasime lisada veel ühe tulba. ![](https://files.slack.com/files-tmb/TUUFNUCSW-F07PS3U36TH-1fd17f5d40/image_720.png)
 * Arutlesime milliste pealkirjade järgi võiks saada tabelis olevat infot sorteerida
 4. AI abil _Search Mask_'i struktuuri loomine
 * Küsisime AI käest kuidas laohalduril oleks kõige mugavam tooteid otsida, palusime häid ja halbu näiteid _Search Mask_'idest.
